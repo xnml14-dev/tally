@@ -1,0 +1,30 @@
+# --- Private data: never commit (statements, labels, eval runs, notes) ---
+data/private/
+runs/
+notes/
+*.xlsx
+*.xls
+*.csv
+*.pdf
+!tests/fixtures/*.csv
+!docs/sources/*.pdf
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# --- OS / editors ---
+.DS_Store
+.idea/
+.vscode/

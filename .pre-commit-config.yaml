@@ -1,0 +1,15 @@
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.8.4
+    hooks:
+      - id: ruff
+        args: [--fix]
+      - id: ruff-format
+
+  - repo: local
+    hooks:
+      - id: no-private-data
+        name: block IBANs, card numbers and private files
+        entry: python scripts/check_no_private_data.py
+        language: system
+        pass_filenames: true
